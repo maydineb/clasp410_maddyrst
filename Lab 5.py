@@ -158,3 +158,5 @@ plt.title('Aquifer Hydropotential and the Dioxane Plume Trajectory')
 plt.legend()
 plt.tight_layout()
 plt.show()
+
+#looks good!
